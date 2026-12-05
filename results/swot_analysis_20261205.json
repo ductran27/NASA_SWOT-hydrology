@@ -1,32 +1,32 @@
 {
   "total_features": 48,
-  "good_quality_features": 32,
-  "mean_elevation": 242.7888539229416,
-  "median_elevation": 179.8335440255213,
-  "std_elevation": 190.53882268274623,
-  "min_elevation": 0.9105830257553837,
-  "max_elevation": 817.1403708316241,
-  "total_water_area_km2": 1683.1508465238426,
-  "elevation_change": 264.47469578333335,
+  "good_quality_features": 35,
+  "mean_elevation": 290.12292708481516,
+  "median_elevation": 221.67668458850682,
+  "std_elevation": 268.75567658312707,
+  "min_elevation": 1.311099615949911,
+  "max_elevation": 1094.9055386726395,
+  "total_water_area_km2": 1780.6037506737425,
+  "elevation_change": 348.58024869722743,
   "spatial_stats": {
     "longitude_range": [
-      -120.15184139115044,
-      -76.63890117890153
+      -121.69439526767374,
+      -77.50751444514745
     ],
     "latitude_range": [
-      25.937316971577566,
-      48.70676169877586
+      25.963178569353058,
+      48.66711408138383
     ],
-    "centroid_lon": -96.87977046939073,
-    "centroid_lat": 36.239484533044696
+    "centroid_lon": -98.75184960550467,
+    "centroid_lat": 36.229658774335384
   },
   "quality_distribution": {
-    "good": 32,
-    "medium": 12,
-    "poor": 4
+    "good": 35,
+    "medium": 8,
+    "poor": 5
   },
-  "mean_uncertainty": 1.114662687219431,
-  "summary": "Tracked 32 water bodies (avg elevation: 242.8 m, total area: 1683.2 km\u00b2)",
-  "analysis_date": "2026-12-05 08:49:58",
+  "mean_uncertainty": 1.1207550032161773,
+  "summary": "Tracked 35 water bodies (avg elevation: 290.1 m, total area: 1780.6 km\u00b2)",
+  "analysis_date": "2026-12-05 19:07:21",
   "observation_count": 48
 }
